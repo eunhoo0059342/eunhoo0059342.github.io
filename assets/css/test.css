@@ -1,0 +1,53 @@
+/* 여기서 css 작업 */
+
+span{
+    font-weight: bold;
+}
+span{
+    font-weight: normal;
+}
+p{
+    color: blue;
+}
+div{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(226, 125, 125);
+}
+
+.alpha{
+    border: 4px solid #000000;
+}
+#a{
+    background-color: red;
+    border: 4px dashed #432912;
+}
+
+.alpha.beta{
+    font-size: 100px;
+}
+.alpha p{
+    font-weight: bold;
+    color: yellow;
+}
+
+.alpha>p{
+    font-size: 50px;
+    font-weight: bold;
+    color: orange;
+}
+
+div:hover{
+    background-color: hotpink !important;
+    width: 400px;
+    height: 400px;
+}
+
+main{
+    background-color: #e4e4e4;
+}
+
+
+h1{
+
+}
